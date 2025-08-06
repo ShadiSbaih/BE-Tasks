@@ -1,0 +1,25 @@
+{
+  "name": "basic-http-server",
+  "version": "1.0.0",
+  "description": "Basic HTTP Server with JSON Response",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "watch": "tsc -w"
+  },
+  "keywords": [
+    "http",
+    "server",
+    "typescript",
+    "json"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
